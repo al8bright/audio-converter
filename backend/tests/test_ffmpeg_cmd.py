@@ -19,7 +19,7 @@ from audioconverter.core.ffmpeg_cmd import (
 from audioconverter.core.pipeline import plan_output
 from audioconverter.core.probe import AudioInfo
 
-SRC = os.path.join("C:\\", "music", "앨범", "01 곡.flac")
+SRC = os.path.join("C:\\" if os.name == "nt" else "/", "music", "앨범", "01 곡.flac")
 FLAC_24_96 = AudioInfo("flac", 96000, 0, 24, has_cover=True)
 MP3_128 = AudioInfo("mp3", 44100, 128_000)
 

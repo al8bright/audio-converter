@@ -111,7 +111,7 @@ FFmpeg가 PATH에 있으면 `pytest`가 실제 변환 시험(형식별 변환, �
 powershell -ExecutionPolicy Bypass -File scripts\build_app.ps1
 ```
 
-1. 정해 둔 FFmpeg 빌드(gyan.dev 8.1 essentials, video_converter와 같은 것)를 한 번 내려받아
+1. 정해 둔 FFmpeg 빌드(gyan.dev 9.1 essentials, video_converter와 같은 것)를 한 번 내려받아
    SHA-256을 확인하고 `backend\.tools`에 둡니다. 빌드하는 PC에 깔린 FFmpeg는 쓰지 않습니다(이 빌드로 시험했으므로).
 2. 백엔드를 PyInstaller로 묶고 옆에 `ffmpeg.exe` · `ffprobe.exe`와 라이선스를 넣은 뒤,
    `audioconverter-backend.exe doctor --bundled`로 FFmpeg · ffprobe · 오디오 인코더가 다 있는지 확인합니다.
